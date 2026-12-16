@@ -1,0 +1,947 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lanre Thawaab Inkspire | Book Marketing for Authors and Publishers</title>
+<meta name="description" content="Book marketing for authors and publishers. Plain advice, clear plans and friendly support from Lanre Thawaab Inkspire.">
+<script>
+(function(){
+  document.documentElement.classList.add('js');
+  try{ if(!sessionStorage.getItem('lti-welcomed')) document.documentElement.classList.add('splash-on'); }
+  catch(e){}
+})();
+</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='12' fill='%230e1a33'/%3E%3Cpath d='M12 17c4-2 8-2 12 1v16c-4-3-8-3-12-1z M36 17c-4-2-8-2-12 1v16c4-3 8-3 12-1z' fill='none' stroke='%23e2c378' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0e1a33; --navy2:#17264a; --gold:#c9a24b; --gold2:#e2c378;
+  --cream:#faf6ec; --cream2:#f3ecdb; --ink:#1d2433; --muted:#5b6475;
+  --white:#ffffff; --line:rgba(14,26,51,.12);
+  --shadow:0 18px 50px rgba(14,26,51,.10);
+  --ease:cubic-bezier(.22,.61,.36,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{font-family:'Inter',system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.8;font-size:17px;-webkit-font-smoothing:antialiased}
+.splash-on body{overflow:hidden}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+h1,h2,h3,h4{font-family:'Playfair Display',Georgia,serif;color:var(--navy);line-height:1.25;font-weight:600}
+h1{font-size:clamp(2.4rem,5vw,3.9rem)}
+h2{font-size:clamp(1.9rem,3.4vw,2.7rem)}
+h3{font-size:1.3rem}
+p{color:var(--muted)}
+.wrap{width:min(1180px,90%);margin-inline:auto}
+section{padding:120px 0}
+.ic{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.eyebrow{display:inline-block;font-size:.8rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);font-weight:600;margin-bottom:18px}
+.sec-head{max-width:700px;margin-bottom:60px}
+.sec-head.center{margin-inline:auto;text-align:center}
+.sec-head p{margin-top:20px;font-size:1.06rem}
+.on-dark h2,.on-dark h3{color:var(--white)}
+.on-dark p{color:rgba(255,255,255,.74)}
+em{font-style:italic;color:var(--gold)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:10px;padding:16px 32px;border-radius:999px;font-weight:600;font-size:.98rem;border:1.5px solid transparent;cursor:pointer;transition:all .4s var(--ease);white-space:nowrap;font-family:inherit}
+.btn .ic{width:18px;height:18px}
+.btn-gold{background:var(--gold);color:var(--navy)}
+.btn-gold:hover{background:var(--gold2);transform:translateY(-2px);box-shadow:0 12px 28px rgba(201,162,75,.35)}
+.btn-line{border-color:rgba(255,255,255,.4);color:var(--white)}
+.btn-line:hover{border-color:var(--gold2);color:var(--gold2)}
+.btn-navy{background:var(--navy);color:var(--white)}
+.btn-navy:hover{background:var(--navy2);transform:translateY(-2px)}
+.btn[disabled]{opacity:.6;cursor:wait}
+
+/* splash */
+.splash{position:fixed;inset:0;z-index:9999;background:radial-gradient(circle at 50% 40%,#1b2d57,#0a1329 70%);display:none;align-items:center;justify-content:center;text-align:center;padding:30px;transition:opacity .8s var(--ease),visibility .8s}
+.splash-on .splash{display:flex}
+.splash.hide{opacity:0;visibility:hidden}
+.splash-inner{max-width:560px}
+.splash svg.logo-svg{width:84px;height:84px;margin:0 auto 34px;animation:rise 1s var(--ease) both}
+.splash h2{color:var(--white);font-size:clamp(2.8rem,8vw,4.8rem);animation:rise 1s .25s var(--ease) both}
+.splash p{color:var(--gold2);font-family:'Playfair Display',serif;font-style:italic;font-size:1.3rem;margin-top:14px;animation:rise 1s .5s var(--ease) both}
+.splash .btn{margin-top:46px;animation:rise 1s .8s var(--ease) both}
+.splash-bar{width:120px;height:2px;background:rgba(255,255,255,.15);margin:38px auto 0;overflow:hidden;border-radius:2px}
+.splash-bar i{display:block;height:100%;width:0;background:var(--gold);animation:fill 3.2s linear forwards}
+@keyframes fill{to{width:100%}}
+@keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+
+/* header */
+.progress{position:fixed;top:0;left:0;height:3px;width:0;background:var(--gold);z-index:1200}
+header{position:fixed;top:0;left:0;right:0;height:84px;z-index:1000;background:rgba(250,246,236,.92);backdrop-filter:blur(12px);transition:box-shadow .4s}
+header.scrolled{box-shadow:0 8px 30px rgba(14,26,51,.08)}
+.nav{height:84px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.logo{display:flex;align-items:center;gap:14px;white-space:nowrap}
+.logo-mark{width:46px;height:46px;position:relative;flex:none}
+.logo-mark svg,.logo-mark img{width:46px;height:46px;border-radius:12px;object-fit:cover}
+.logo-mark img{display:none;position:absolute;inset:0}
+.logo-mark.has-img img{display:block}
+.logo-mark.has-img svg{display:none}
+.logo-text{font-family:'Playfair Display',serif;font-size:1.15rem;font-weight:600;color:var(--navy)}
+.logo-text em{color:var(--gold)}
+.menu{display:flex;align-items:center;gap:34px}
+.menu a.lnk{font-size:.95rem;font-weight:500;color:var(--navy);white-space:nowrap;position:relative;padding:6px 0}
+.menu a.lnk::after{content:"";position:absolute;left:0;bottom:0;height:1.5px;width:0;background:var(--gold);transition:width .4s var(--ease)}
+.menu a.lnk:hover::after{width:100%}
+.burger{display:none;width:48px;height:48px;border-radius:12px;border:1px solid var(--line);background:transparent;cursor:pointer;align-items:center;justify-content:center;color:var(--navy)}
+.burger .ic{width:24px;height:24px}
+
+/* hero */
+.hero{background:radial-gradient(circle at 80% 20%,#1d3163 0%,var(--navy) 55%,#09112a 100%);padding:180px 0 0;color:var(--white);position:relative;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:80px;align-items:center;padding-bottom:90px}
+.pill{display:inline-flex;align-items:center;gap:10px;padding:10px 22px;border:1px solid rgba(226,195,120,.45);border-radius:999px;color:var(--gold2);font-size:.9rem;letter-spacing:.04em;margin-bottom:32px}
+.pill .ic{width:16px;height:16px}
+.hero h1{color:var(--white);margin-bottom:28px}
+.hero p.lead{color:rgba(255,255,255,.8);font-size:1.15rem;max-width:540px;margin-bottom:40px}
+.hero-btns{display:flex;gap:18px;flex-wrap:wrap}
+.photo-wrap{position:relative;max-width:430px;margin-left:auto;width:100%}
+.photo{position:relative;aspect-ratio:4/5;border-radius:26px;overflow:hidden;border:1px solid rgba(226,195,120,.5);background:linear-gradient(160deg,#243a72,#121f40);display:flex;align-items:center;justify-content:center;box-shadow:0 30px 80px rgba(0,0,0,.4)}
+.photo-ph{font-family:'Playfair Display',serif;font-size:5.5rem;color:var(--gold2);letter-spacing:.06em}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.facts{border-top:1px solid rgba(255,255,255,.12);display:grid;grid-template-columns:repeat(4,1fr)}
+.fact{padding:40px 20px;text-align:center;border-right:1px solid rgba(255,255,255,.12)}
+.fact:last-child{border-right:none}
+.fact b{display:block;font-family:'Playfair Display',serif;font-size:1.9rem;color:var(--gold2);font-weight:600;line-height:1.3}
+.fact span{color:rgba(255,255,255,.7);font-size:.92rem}
+.js .hero-anim{opacity:0;transform:translateY(22px)}
+.ready .hero-anim{opacity:1;transform:none;transition:opacity 1s var(--ease),transform 1s var(--ease);transition-delay:calc(var(--i,0) * 140ms)}
+
+/* where strip */
+.where{background:var(--cream2);padding:30px 0;border-bottom:1px solid var(--line);text-align:center}
+.where p{font-size:.98rem;max-width:900px;margin:0 auto}
+.where b{color:var(--navy);font-weight:600}
+
+/* welcome letter */
+.welcome-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:90px;align-items:start}
+.letter p{margin-bottom:22px;font-size:1.08rem}
+.letter .sign{font-family:'Playfair Display',serif;font-style:italic;font-size:1.7rem;color:var(--navy);margin-top:28px}
+.notes{display:grid;gap:0}
+.notes div{padding:30px 0;border-top:1px solid var(--line)}
+.notes div:last-child{border-bottom:1px solid var(--line)}
+.notes h3{font-size:1.2rem;margin-bottom:8px}
+.notes p{font-size:.98rem}
+
+/* problem */
+.alt{background:var(--white)}
+.prob-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:90px;align-items:start}
+.prob-text p{font-size:1.08rem;margin-bottom:22px}
+.points{display:grid;gap:0}
+.points div{padding:32px 0;border-top:1px solid var(--line)}
+.points div:last-child{border-bottom:1px solid var(--line)}
+.points h3{font-size:1.25rem;margin-bottom:10px}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:90px;align-items:center}
+.about-photo{max-width:430px}
+.about-photo .photo{box-shadow:var(--shadow)}
+.about p{margin-bottom:22px;font-size:1.06rem}
+.about h3{margin:40px 0 18px;font-size:1.45rem}
+.beliefs{display:grid;gap:14px}
+.beliefs li{display:flex;gap:14px;color:var(--muted)}
+.beliefs .ic{width:20px;height:20px;color:var(--gold);margin-top:5px}
+.signature{font-family:'Playfair Display',serif;font-style:italic;font-size:1.9rem;color:var(--navy);margin-top:34px}
+
+/* services */
+.svc-list{max-width:980px;margin:0 auto}
+.svc{display:grid;grid-template-columns:.8fr 1.2fr auto;gap:40px;align-items:center;padding:38px 0;border-top:1px solid var(--line);transition:padding-left .5s var(--ease)}
+.svc:last-child{border-bottom:1px solid var(--line)}
+.svc:hover{padding-left:14px}
+.svc h3{font-size:1.3rem}
+.svc p{font-size:1rem}
+.svc a{font-size:.92rem;font-weight:600;color:var(--navy);white-space:nowrap;border-bottom:1.5px solid var(--gold);padding-bottom:2px;transition:color .3s}
+.svc a:hover{color:var(--gold)}
+
+/* method */
+.dark{background:var(--navy);color:var(--white)}
+.steps5{display:grid;grid-template-columns:repeat(5,1fr);gap:24px}
+.step{padding:34px 26px;border:1px solid rgba(255,255,255,.14);border-radius:20px;transition:all .5s var(--ease);background:rgba(255,255,255,.03)}
+.step:hover{transform:translateY(-6px);border-color:var(--gold)}
+.step .n{font-family:'Playfair Display',serif;font-size:2.2rem;color:var(--gold);display:block;margin-bottom:16px}
+.step h3{color:var(--white);font-size:1.3rem;margin-bottom:12px}
+.step p{font-size:.95rem;color:rgba(255,255,255,.72)}
+
+/* timeline */
+.timeline{max-width:780px;margin:0 auto;position:relative;padding-left:70px}
+.timeline::before{content:"";position:absolute;left:23px;top:8px;bottom:8px;width:1.5px;background:linear-gradient(var(--gold),rgba(201,162,75,.15))}
+.t-item{position:relative;margin-bottom:52px}
+.t-item:last-child{margin-bottom:0}
+.t-num{position:absolute;left:-70px;top:0;width:48px;height:48px;border-radius:50%;background:var(--navy);color:var(--gold2);display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-size:1.15rem}
+.t-item h3{margin-bottom:8px}
+
+/* who */
+.who-grid{display:grid;grid-template-columns:1fr 1fr;gap:90px;align-items:start}
+.who-grid p{font-size:1.06rem}
+.who-list li{padding:24px 0;border-top:1px solid var(--line)}
+.who-list li:last-child{border-bottom:1px solid var(--line)}
+.who-list b{display:block;color:var(--navy);font-weight:600;margin-bottom:4px;font-family:'Playfair Display',serif;font-size:1.15rem}
+.who-list span{font-size:.97rem;color:var(--muted)}
+.genres{margin-top:36px}
+.genres h3{margin-bottom:20px;font-size:1.25rem}
+.values{display:flex;flex-wrap:wrap;gap:10px}
+.chip{padding:9px 20px;border-radius:999px;background:var(--cream2);color:var(--navy);font-size:.92rem;font-weight:500;border:1px solid var(--line)}
+
+/* promise + testimonials */
+.promise{max-width:760px;margin:0 auto 80px;text-align:center}
+.promise blockquote{font-family:'Playfair Display',serif;font-size:clamp(1.45rem,2.5vw,2rem);color:var(--navy);line-height:1.55;font-style:italic}
+.grid{display:grid;gap:32px}
+.g3{grid-template-columns:repeat(3,1fr)}
+.testi-card{background:var(--white);border:1px solid var(--line);border-radius:20px;padding:40px 36px}
+.testi-card q{display:block;font-family:'Playfair Display',serif;font-size:1.15rem;color:var(--navy);quotes:none;margin-bottom:22px;line-height:1.6}
+.testi-card b{display:block;color:var(--navy);font-size:.95rem}
+.testi-card span{font-size:.85rem;color:var(--muted)}
+.testi-invite{max-width:680px;margin:0 auto;text-align:center;background:var(--cream);border:1px dashed rgba(201,162,75,.7);border-radius:22px;padding:52px 40px}
+.testi-invite h3{margin-bottom:14px}
+.testi-invite .btn{margin-top:26px}
+
+/* checklist */
+.check-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:60px;align-items:start}
+.panel{background:var(--white);border:1px solid var(--line);border-radius:24px;padding:48px 44px;box-shadow:var(--shadow)}
+.bar{height:10px;background:var(--cream2);border-radius:999px;overflow:hidden;margin:20px 0 10px}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--gold),var(--gold2));border-radius:999px;transition:width .6s var(--ease)}
+.bar-txt{display:flex;justify-content:space-between;font-size:.88rem;color:var(--muted);margin-bottom:24px}
+.cl{display:grid;gap:6px;margin-bottom:26px}
+.cl label{display:flex;gap:16px;align-items:flex-start;padding:12px 14px;border-radius:12px;cursor:pointer;transition:background .3s;font-size:.98rem;color:var(--ink)}
+.cl label:hover{background:var(--cream)}
+.cl input{appearance:none;width:22px;height:22px;border:1.5px solid #b9ae93;border-radius:7px;flex:none;margin-top:3px;cursor:pointer;display:grid;place-content:center;transition:all .3s}
+.cl input::after{content:"";width:10px;height:6px;border-left:2px solid var(--navy);border-bottom:2px solid var(--navy);transform:rotate(-45deg) scale(0);margin-top:-2px;transition:transform .25s}
+.cl input:checked{background:var(--gold);border-color:var(--gold)}
+.cl input:checked::after{transform:rotate(-45deg) scale(1)}
+.cl input:checked + span{color:var(--muted);text-decoration:line-through;text-decoration-color:rgba(91,100,117,.4)}
+.link-btn{background:none;border:none;color:var(--muted);text-decoration:underline;cursor:pointer;font-size:.9rem;font-family:inherit}
+.news{background:var(--navy);border-radius:24px;padding:46px 40px;color:var(--white);position:sticky;top:120px}
+.news h3{color:var(--white);margin-bottom:14px}
+.news p{color:rgba(255,255,255,.74);margin-bottom:26px;font-size:.98rem}
+
+/* tips */
+.tips{display:grid;grid-template-columns:repeat(2,1fr);gap:0 80px;max-width:1000px;margin:0 auto}
+.tip{padding:34px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:auto 1fr;gap:24px}
+.tip .n{font-family:'Playfair Display',serif;color:var(--gold);font-size:1.5rem;line-height:1.3}
+.tip h3{margin-bottom:8px;font-size:1.2rem}
+.tip p{font-size:.98rem}
+
+/* fb band */
+.fb-band{padding:80px 0;background:linear-gradient(120deg,var(--navy),var(--navy2));color:var(--white)}
+.fb-in{display:flex;align-items:center;justify-content:space-between;gap:50px;flex-wrap:wrap}
+.fb-in h2{color:var(--white);font-size:clamp(1.6rem,3vw,2.2rem);margin-bottom:12px}
+.fb-in p{color:rgba(255,255,255,.76);max-width:540px}
+
+/* faq */
+.faq{max-width:840px;margin:0 auto;display:grid;gap:14px}
+details{background:var(--white);border:1px solid var(--line);border-radius:16px;transition:box-shadow .4s}
+details[open]{box-shadow:var(--shadow)}
+summary{list-style:none;cursor:pointer;padding:24px 30px;font-family:'Playfair Display',serif;font-size:1.12rem;color:var(--navy);display:flex;justify-content:space-between;gap:20px;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-family:'Inter',sans-serif;font-size:1.6rem;color:var(--gold);transition:transform .4s var(--ease);flex:none}
+details[open] summary::after{transform:rotate(45deg)}
+details p{padding:0 30px 26px;font-size:1rem}
+
+/* contact */
+.contact-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}
+.contact-grid > div > p{font-size:1.06rem}
+.info{display:grid;gap:24px;margin-top:38px}
+.info div{display:flex;gap:18px;align-items:flex-start}
+.info .ico{width:48px;height:48px;border-radius:14px;background:var(--navy);color:var(--gold2);display:flex;align-items:center;justify-content:center;flex:none}
+.info .ico .ic{width:20px;height:20px}
+.info b{display:block;color:var(--navy);font-weight:600}
+.info span,.info a{color:var(--muted);font-size:.96rem}
+.info a:hover{color:var(--gold)}
+form .row{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.field{margin-bottom:22px}
+label.lb{display:block;font-size:.88rem;font-weight:600;color:var(--navy);margin-bottom:8px}
+input[type=text],input[type=email],select,textarea{width:100%;padding:16px 18px;border-radius:12px;border:1.5px solid #d9d0b9;background:var(--cream);font-family:inherit;font-size:1rem;color:var(--ink);transition:border-color .3s,box-shadow .3s}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 4px rgba(201,162,75,.18)}
+textarea{min-height:150px;resize:vertical}
+.hp{position:absolute;left:-9999px;opacity:0;height:0;width:0}
+.form-msg{margin-top:18px;font-size:.96rem;min-height:1.4em}
+.form-msg.ok{color:#2f7a4d}
+.form-msg.err{color:#b3402f}
+.agree{display:flex;gap:12px;align-items:flex-start;font-size:.9rem;color:var(--muted);margin-bottom:22px}
+.agree input{margin-top:5px;accent-color:var(--gold)}
+.news input[type=email]{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.2);color:var(--white);margin-bottom:16px}
+.news input::placeholder{color:rgba(255,255,255,.5)}
+.news .form-msg.ok{color:var(--gold2)}
+.news .form-msg.err{color:#ffb3a5}
+
+/* footer */
+footer{background:#09112a;color:rgba(255,255,255,.7);padding:90px 0 40px}
+.f-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:60px;padding-bottom:60px;border-bottom:1px solid rgba(255,255,255,.1)}
+footer .logo-text{color:var(--white)}
+footer p{color:rgba(255,255,255,.6);margin-top:20px;max-width:340px;font-size:.96rem}
+footer h4{color:var(--white);font-size:1.05rem;margin-bottom:22px}
+footer li{margin-bottom:12px;font-size:.95rem}
+footer a:hover{color:var(--gold2)}
+.f-bot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;padding-top:34px;font-size:.88rem}
+.f-bot button{background:none;border:none;color:inherit;cursor:pointer;font:inherit;text-decoration:underline}
+
+/* dialogs and extras */
+dialog{border:none;border-radius:24px;padding:48px 44px;width:min(600px,92%);max-height:90vh;overflow:auto;margin:auto;box-shadow:0 40px 100px rgba(0,0,0,.4)}
+dialog::backdrop{background:rgba(9,17,42,.7);backdrop-filter:blur(4px)}
+dialog h3{margin-bottom:16px;font-size:1.7rem}
+dialog p{margin-bottom:16px;font-size:.98rem}
+.x{position:absolute;right:18px;top:18px;width:42px;height:42px;border-radius:50%;border:none;background:var(--cream2);cursor:pointer;font-size:1.4rem;color:var(--navy)}
+#toTop{position:fixed;right:26px;bottom:26px;width:52px;height:52px;border-radius:50%;background:var(--navy);color:var(--gold2);border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;opacity:0;visibility:hidden;transform:translateY(14px);transition:all .5s var(--ease);z-index:900;box-shadow:var(--shadow)}
+#toTop.show{opacity:1;visibility:visible;transform:none}
+#toTop .ic{width:22px;height:22px;transform:rotate(-90deg)}
+.js .reveal{opacity:0;transform:translateY(24px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.js .reveal.in{opacity:1;transform:none}
+
+/* responsive */
+@media(max-width:1120px){
+  .burger{display:flex}
+  .menu{position:fixed;top:84px;left:0;right:0;background:var(--cream);flex-direction:column;align-items:flex-start;gap:6px;padding:26px 6% 34px;box-shadow:0 30px 40px rgba(14,26,51,.12);transform:translateY(-12px);opacity:0;visibility:hidden;transition:all .45s var(--ease)}
+  .menu.open{transform:none;opacity:1;visibility:visible}
+  .menu a.lnk{padding:14px 0;font-size:1.05rem;width:100%;border-bottom:1px solid var(--line)}
+  .menu .btn{margin-top:18px}
+  .steps5{grid-template-columns:repeat(3,1fr)}
+}
+@media(max-width:980px){
+  section{padding:92px 0}
+  .hero{padding-top:140px}
+  .hero-grid,.welcome-grid,.prob-grid,.about-grid,.who-grid,.check-grid,.contact-grid{grid-template-columns:1fr;gap:56px}
+  .photo-wrap{margin:0 auto}
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .facts{grid-template-columns:repeat(2,1fr)}
+  .fact:nth-child(2){border-right:none}
+  .fact:nth-child(-n+2){border-bottom:1px solid rgba(255,255,255,.12)}
+  .svc{grid-template-columns:1fr;gap:12px}
+  .tips{grid-template-columns:1fr}
+  .news{position:static}
+  .f-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:640px){
+  body{font-size:16px}
+  section{padding:76px 0}
+  .g3,.steps5{grid-template-columns:1fr}
+  form .row{grid-template-columns:1fr}
+  .logo-text{font-size:1rem}
+  .panel,.news,dialog{padding:34px 24px}
+  .timeline{padding-left:58px}
+  .t-num{left:-58px}
+  .f-grid{grid-template-columns:1fr}
+  .btn{padding:15px 26px}
+  .hero-btns .btn{width:100%;justify-content:center}
+}
+@media(prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+  .js .reveal,.js .hero-anim{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<!-- Icon sprite -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="logo-art" viewBox="0 0 48 48">
+    <rect width="48" height="48" rx="12" fill="#0e1a33"/>
+    <path d="M12 17c4-2 8-2 12 1v16c-4-3-8-3-12-1z" fill="none" stroke="#e2c378" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M36 17c-4-2-8-2-12 1v16c4-3 8-3 12-1z" fill="none" stroke="#c9a24b" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M36 6l1.4 3.6L41 11l-3.6 1.4L36 16l-1.4-3.6L31 11l3.6-1.4z" fill="#e2c378"/>
+  </symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12l4.5 4.5L19 7"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path d="M3 6h18v12H3z"/><path d="M3 7l9 7 9-7"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6 7-11a7 7 0 10-14 0c0 5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+  <symbol id="i-fb" viewBox="0 0 24 24"><path d="M14 8h3V4h-3a4 4 0 00-4 4v2H7v4h3v7h4v-7h3l1-4h-4V8z"/></symbol>
+</svg>
+
+<!-- Welcome splash -->
+<div class="splash" id="splash" role="dialog" aria-label="Welcome">
+  <div class="splash-inner">
+    <svg class="ic logo-svg" aria-hidden="true"><use href="#logo-art"/></svg>
+    <h2>Welcome</h2>
+    <p>to Lanre Thawaab Inkspire</p>
+    <button class="btn btn-gold" id="enterBtn" type="button">Come on in</button>
+    <div class="splash-bar"><i></i></div>
+  </div>
+</div>
+
+<div class="progress" id="progress"></div>
+
+<header id="top">
+  <div class="wrap nav">
+    <a href="#home" class="logo" aria-label="Lanre Thawaab Inkspire home">
+      <span class="logo-mark" id="logoMark">
+        <svg class="ic" aria-hidden="true"><use href="#logo-art"/></svg>
+        <img src="images/logo.png" alt="" onload="document.getElementById('logoMark').classList.add('has-img')" onerror="this.remove()">
+      </span>
+      <span class="logo-text">Lanre Thawaab <em>Inkspire</em></span>
+    </a>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" type="button"><svg class="ic" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <nav class="menu" id="menu" aria-label="Main">
+      <a class="lnk" href="#home">Home</a>
+      <a class="lnk" href="#about">About</a>
+      <a class="lnk" href="#services">Services</a>
+      <a class="lnk" href="#method">Method</a>
+      <a class="lnk" href="#resources">Free Checklist</a>
+      <a class="lnk" href="#faq">FAQ</a>
+      <a class="lnk" href="#contact">Contact</a>
+      <a class="btn btn-gold" href="#contact">Work With Me</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <span class="pill hero-anim" style="--i:0"><svg class="ic" aria-hidden="true"><use href="#i-spark"/></svg>Welcome</span>
+        <h1 class="hero-anim" style="--i:1">Your book is finished. Now let's get <em>people reading it.</em></h1>
+        <p class="lead hero-anim" style="--i:2">I'm Lanre, and I do book marketing for authors and publishers. I'll help you work out who your readers are, where they spend their time, and how to get your book in front of them.</p>
+        <div class="hero-btns hero-anim" style="--i:3">
+          <a href="#contact" class="btn btn-gold">Tell me about your book <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a href="#services" class="btn btn-line">See what I do</a>
+        </div>
+      </div>
+      <div class="photo-wrap hero-anim" style="--i:3">
+        <div class="photo">
+          <span class="photo-ph">LTI</span>
+          <img src="images/lanre.jpg" alt="Lanre Thawaab, book marketing specialist" onerror="this.remove()">
+        </div>
+      </div>
+    </div>
+    <div class="facts hero-anim" style="--i:5">
+      <div class="fact"><b>Free</b><span>First chat about your book</span></div>
+      <div class="fact"><b>24 to 48 hours</b><span>Usual reply time</span></div>
+      <div class="fact"><b>Worldwide</b><span>Everything done online</span></div>
+      <div class="fact"><b>8</b><span>Ways I can help</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="where">
+  <div class="wrap"><p><b>Where I help your book get seen:</b> Amazon, Goodreads, BookTok, Facebook, Instagram, newsletters, podcasts, book blogs, NetGalley and BookSirens.</p></div>
+</div>
+
+<!-- WELCOME LETTER -->
+<section id="welcome">
+  <div class="wrap welcome-grid">
+    <div class="letter reveal">
+      <span class="eyebrow">Hello</span>
+      <h2 style="margin-bottom:30px">Glad you stopped by</h2>
+      <p>If you're reading this, you've probably written a book, or you're close to finishing one. That's a real achievement, and I hope you're proud of it.</p>
+      <p>Getting the book noticed is a different job, and most authors were never taught how to do it. That's the part I help with. Some people come to me with a manuscript and no plan. Others published a couple of years ago and can't work out why sales went quiet. Both are completely normal.</p>
+      <p>Have a look around. When you feel like it, send me a message and tell me about your book.</p>
+      <div class="sign">Lanre</div>
+    </div>
+    <div class="notes reveal">
+      <div><h3>Haven't published yet?</h3><p>Good. The earlier we talk, the more we can do before launch day.</p></div>
+      <div><h3>Already published?</h3><p>It's not too late. A new description, better reviews or a fresh push can wake a book up.</p></div>
+      <div><h3>Just curious?</h3><p>Ask me anything. The first chat is free, and there's no pressure to go further.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROBLEM -->
+<section class="alt" id="problem">
+  <div class="wrap prob-grid">
+    <div class="prob-text reveal">
+      <span class="eyebrow">Why this matters</span>
+      <h2 style="margin-bottom:28px">Good books go unread all the time</h2>
+      <p>Thousands of new books are published every day. Plenty of them are well written and nicely designed, and they still sell a handful of copies.</p>
+      <p>It usually isn't the book. The right readers just never came across it.</p>
+    </div>
+    <div class="points reveal">
+      <div><h3>Readers can't buy what they can't find</h3><p>If your book isn't easy to spot where readers browse, it stays hidden, however good it is.</p></div>
+      <div><h3>The cover only gets them to the page</h3><p>After that, your description, categories and reviews decide whether someone clicks buy.</p></div>
+      <div><h3>Doing everything is exhausting</h3><p>Posting a bit on every platform with no plan wears authors out and rarely works. Fewer things, done properly, do better.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="wrap about-grid">
+    <div class="about-photo reveal">
+      <div class="photo">
+        <span class="photo-ph">LTI</span>
+        <img src="images/lanre.jpg" alt="Lanre Thawaab" onerror="this.remove()">
+      </div>
+    </div>
+    <div class="reveal">
+      <span class="eyebrow">About me</span>
+      <h2 style="margin-bottom:30px">I like good books, and I hate seeing them ignored</h2>
+      <p>I got into book marketing because I kept seeing strong books go unnoticed. Nothing was wrong with them. Nobody had simply shown them to the right readers. That bothered me enough to make it my job.</p>
+      <p>Now I work with authors and publishers in different countries, mostly online. I like clear plans and plain talk. I don't like hype, and I won't promise you a bestseller. What I will do is work hard on your book and tell you honestly how it's going.</p>
+      <h3>What I believe</h3>
+      <ul class="beliefs">
+        <li><svg class="ic"><use href="#i-check"/></svg>You should always understand what I'm doing and why.</li>
+        <li><svg class="ic"><use href="#i-check"/></svg>Your marketing should sound like you, not like a stranger.</li>
+        <li><svg class="ic"><use href="#i-check"/></svg>Small things done steadily beat one loud week.</li>
+        <li><svg class="ic"><use href="#i-check"/></svg>Readers are people, and they deserve to be treated that way.</li>
+      </ul>
+      <div class="signature">Lanre Thawaab</div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="alt" id="services">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <span class="eyebrow">What I do</span>
+      <h2>Eight ways I can help</h2>
+      <p>Pick one, or put a few together. Either way, we start with a free chat about your book and what you want from it.</p>
+    </div>
+    <div class="svc-list">
+      <div class="svc reveal"><h3>Book Launch Strategy</h3><p>A week by week plan for the run up to your release, launch week, and the months after. You'll always know what to do next and why.</p><a href="#contact" data-service="Book Launch Strategy">Ask about this</a></div>
+      <div class="svc reveal"><h3>Amazon Page Optimization</h3><p>Your book page is where most readers decide. I rewrite the description, choose categories and keywords, and tidy up your author page.</p><a href="#contact" data-service="Amazon Page Optimization">Ask about this</a></div>
+      <div class="svc reveal"><h3>Social Media and Content Strategy</h3><p>A posting plan that fits the time you really have, on the platforms your readers use. I can write the posts or help you find your own voice.</p><a href="#contact" data-service="Social Media and Content Strategy">Ask about this</a></div>
+      <div class="svc reveal"><h3>ARC and Reviewer Outreach</h3><p>I find readers who enjoy your kind of book, invite them politely, and keep track of who has read it and who has reviewed it.</p><a href="#contact" data-service="ARC and Reviewer Outreach">Ask about this</a></div>
+      <div class="svc reveal"><h3>Newsletter and Email Marketing</h3><p>A sign up page, a welcome email and a launch series, so readers who like your book can hear from you again.</p><a href="#contact" data-service="Newsletter and Email Marketing">Ask about this</a></div>
+      <div class="svc reveal"><h3>Media, Podcast and Blog Pitching</h3><p>I research shows, blogs and writers that suit your book, then write pitches that are short, polite and personal.</p><a href="#contact" data-service="Media, Podcast and Blog Pitching">Ask about this</a></div>
+      <div class="svc reveal"><h3>Author Brand and Website Content</h3><p>Your bio, your story and your website pages, written so you sound like yourself, only clearer.</p><a href="#contact" data-service="Author Brand and Website Content">Ask about this</a></div>
+      <div class="svc reveal"><h3>Private Consultation</h3><p>One session, just you and me, going through your book and your options. You get a written summary afterward so nothing gets lost.</p><a href="#contact" data-service="Private Consultation">Ask about this</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- METHOD -->
+<section class="dark on-dark" id="method">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <span class="eyebrow">The Inkspire Method</span>
+      <h2>How I approach every book</h2>
+      <p>Five simple stages. They keep each project focused, and they keep you from feeling lost.</p>
+    </div>
+    <div class="steps5">
+      <div class="step reveal"><span class="n">01</span><h3>Insight</h3><p>I read your book and study your genre, your readers and what's working for similar books.</p></div>
+      <div class="step reveal"><span class="n">02</span><h3>Identity</h3><p>We settle on how to describe your book, and you, in a few clear lines.</p></div>
+      <div class="step reveal"><span class="n">03</span><h3>Influence</h3><p>We find the reviewers, bloggers, hosts and reader groups who might share your book.</p></div>
+      <div class="step reveal"><span class="n">04</span><h3>Impact</h3><p>The launch itself, with everything in the plan happening at the right time.</p></div>
+      <div class="step reveal"><span class="n">05</span><h3>Increase</h3><p>We look at what worked, drop what didn't, and keep the book moving.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section id="process">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <span class="eyebrow">Working together</span>
+      <h2>What happens after you message me</h2>
+    </div>
+    <div class="timeline">
+      <div class="t-item reveal"><span class="t-num">1</span><h3>We have a chat</h3><p>You tell me about your book, what you hope for and what worries you. It's free, and you don't have to commit to anything.</p></div>
+      <div class="t-item reveal"><span class="t-num">2</span><h3>I do my homework</h3><p>I read, research and work out what makes your book different and who is most likely to love it.</p></div>
+      <div class="t-item reveal"><span class="t-num">3</span><h3>You get a written plan</h3><p>In plain language, with priorities and timing. If something doesn't feel right, we change it.</p></div>
+      <div class="t-item reveal"><span class="t-num">4</span><h3>We get to work</h3><p>I send regular updates, so you always know where things stand and never have to chase me.</p></div>
+      <div class="t-item reveal"><span class="t-num">5</span><h3>We look back</h3><p>We go over what worked, enjoy the wins, and decide what to do next.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- WHO -->
+<section class="alt" id="who">
+  <div class="wrap who-grid">
+    <div class="reveal">
+      <span class="eyebrow">Who I work with</span>
+      <h2 style="margin-bottom:26px">Authors and publishers at any stage</h2>
+      <p>Whether it's your first book or your fifteenth, I'll start from where you are, not where a template says you should be.</p>
+      <div class="genres">
+        <h3>Genres I enjoy</h3>
+        <div class="values">
+          <span class="chip">Romance</span><span class="chip">Fantasy and Sci-Fi</span><span class="chip">Thriller and Mystery</span><span class="chip">Christian and Faith Based</span><span class="chip">Memoir</span><span class="chip">Self Help</span><span class="chip">Business</span><span class="chip">Young Adult</span><span class="chip">Children's</span><span class="chip">Poetry</span>
+        </div>
+      </div>
+    </div>
+    <ul class="who-list reveal">
+      <li><b>First time authors</b><span>You've finished your first book and want to begin the right way.</span></li>
+      <li><b>Self published authors</b><span>You've been doing it all yourself and could use an experienced hand.</span></li>
+      <li><b>Independent publishers</b><span>You have several titles and need dependable marketing help.</span></li>
+      <li><b>Authors with older books</b><span>You'd like a book from a few years back to get a second chance.</span></li>
+      <li><b>Writers about to launch</b><span>Your release date is coming and you want a calm, clear plan.</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- PROMISE + TESTIMONIALS -->
+<section id="promise">
+  <div class="wrap">
+    <div class="promise reveal">
+      <span class="eyebrow">My promise</span>
+      <blockquote>I'll treat your book with care, tell you the truth, and keep working with you until you feel clear and ready.</blockquote>
+    </div>
+    <div class="sec-head center reveal" style="margin-bottom:50px">
+      <span class="eyebrow">Kind words</span>
+      <h2>What authors say</h2>
+    </div>
+    <div id="testiWrap"></div>
+  </div>
+</section>
+
+<!-- RESOURCES -->
+<section class="alt" id="resources">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <span class="eyebrow">Free for you</span>
+      <h2>A launch checklist you can actually use</h2>
+      <p>Tick things off as you go. Your progress is saved on this device, so you can leave and come back whenever.</p>
+    </div>
+    <div class="check-grid">
+      <div class="panel reveal">
+        <div class="bar-txt"><strong id="clCount" style="color:var(--navy)">0 of 15 done</strong><span id="clPct">0%</span></div>
+        <div class="bar"><i id="clBar"></i></div>
+        <div class="cl" id="clList"></div>
+        <button type="button" class="link-btn" id="clReset">Clear all ticks</button>
+      </div>
+      <div class="news reveal">
+        <h3>Want the occasional tip by email?</h3>
+        <p>I send a short note now and then with something useful for authors. No spam, and you can leave whenever you like.</p>
+        <form data-form data-success="Thank you, you're on the list." novalidate>
+          <input type="hidden" name="_subject" value="New newsletter sign up">
+          <input type="hidden" name="form_type" value="Newsletter">
+          <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off">
+          <input type="email" name="email" placeholder="Your email address" required aria-label="Your email address">
+          <button class="btn btn-gold" type="submit" style="width:100%;justify-content:center">Sign me up</button>
+          <p class="form-msg" role="status"></p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TIPS -->
+<section id="tips">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <span class="eyebrow">Try these first</span>
+      <h2>Six things you can do this week</h2>
+    </div>
+    <div class="tips">
+      <div class="tip reveal"><span class="n">1</span><div><h3>Rewrite your description for the reader</h3><p>Say how the book will make them feel, not only what happens in it.</p></div></div>
+      <div class="tip reveal"><span class="n">2</span><div><h3>Shrink your cover</h3><p>Most people first see it as a tiny thumbnail. Check you can still read the title.</p></div></div>
+      <div class="tip reveal"><span class="n">3</span><div><h3>Start an email list early</h3><p>People who sign up before launch are the most likely to buy and review.</p></div></div>
+      <div class="tip reveal"><span class="n">4</span><div><h3>Ask for reviews nicely</h3><p>Ask early, make it easy, and always say thank you.</p></div></div>
+      <div class="tip reveal"><span class="n">5</span><div><h3>Pick one or two platforms</h3><p>Choose where your readers actually hang out and show up there regularly.</p></div></div>
+      <div class="tip reveal"><span class="n">6</span><div><h3>Keep going after launch week</h3><p>The months afterward matter more than most authors expect.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FACEBOOK -->
+<section class="fb-band">
+  <div class="wrap fb-in">
+    <div>
+      <h2>Come say hello on Facebook</h2>
+      <p>I share marketing ideas, encouragement for authors, and the odd update on what I'm working on.</p>
+    </div>
+    <a class="btn btn-gold fb-link" href="https://www.facebook.com/" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-fb"/></svg>Find me on Facebook</a>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <span class="eyebrow">Questions</span>
+      <h2>Things people often ask me</h2>
+    </div>
+    <div class="faq reveal">
+      <details><summary>Does my book have to be published already?</summary><p>No. Plenty of authors get in touch while they're still writing or editing. That's actually ideal, because it gives us more time to prepare.</p></details>
+      <details><summary>How do we get started?</summary><p>Send me a short message using the form below. We'll have a free chat about your book and your goals, and you can decide from there.</p></details>
+      <details><summary>How long does a campaign usually last?</summary><p>Most run between 4 and 12 weeks. It depends on your goals and how much groundwork your book needs.</p></details>
+      <details><summary>How fast will you reply?</summary><p>Within 24 to 48 hours.</p></details>
+      <details><summary>Can you work with me if I live in another country?</summary><p>Yes. Everything is done online, so where you live doesn't matter.</p></details>
+      <details><summary>Can you guarantee a bestseller?</summary><p>No, and be careful of anyone who says they can. I can promise a clear plan, careful work and honest updates, which gives your book the best chance.</p></details>
+      <details><summary>Do I need to be on social media?</summary><p>Not necessarily. We'll pick the places that suit you and your readers. A couple done well beat six done badly.</p></details>
+      <details><summary>Will you write things for me, or do I write them?</summary><p>Either. For some services I'll write the copy myself. If you'd rather use your own words, I'll guide you and give feedback.</p></details>
+      <details><summary>How long does an Amazon page project take?</summary><p>Usually 1 to 2 weeks, depending on how much needs changing.</p></details>
+      <details><summary>What do you need from me to begin?</summary><p>A copy or summary of your book, an idea of your goals, and any marketing you've already done. If you have none of that yet, it's fine.</p></details>
+      <details><summary>Do you work with traditionally published authors?</summary><p>Yes. Many authors with a publisher add their own marketing support on top of what the publisher does.</p></details>
+      <details><summary>What happens to my details?</summary><p>I only use them to reply to you. I never sell them or share them. There's more in the privacy notice at the bottom of the page.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="alt" id="contact">
+  <div class="wrap contact-grid">
+    <div class="reveal">
+      <span class="eyebrow">Get in touch</span>
+      <h2 style="margin-bottom:20px">Tell me about your book</h2>
+      <p>Write a few lines about it and what you're hoping for. I'll reply personally. The first chat is free.</p>
+      <div class="info">
+        <div><span class="ico"><svg class="ic"><use href="#i-mail"/></svg></span><p style="margin:0"><b>Email</b><a href="mailto:lanrethawaabinkspire@gmail.com">lanrethawaabinkspire@gmail.com</a></p></div>
+        <div><span class="ico"><svg class="ic"><use href="#i-fb"/></svg></span><p style="margin:0"><b>Facebook</b><a class="fb-link" href="https://www.facebook.com/" target="_blank" rel="noopener">Visit my page</a></p></div>
+        <div><span class="ico"><svg class="ic"><use href="#i-clock"/></svg></span><p style="margin:0"><b>Reply time</b><span>Within 24 to 48 hours</span></p></div>
+        <div><span class="ico"><svg class="ic"><use href="#i-pin"/></svg></span><p style="margin:0"><b>Where I work</b><span>Online, with authors everywhere</span></p></div>
+      </div>
+    </div>
+    <div class="panel reveal">
+      <form data-form data-success="Thank you, your message is on its way to me. I'll reply within 24 to 48 hours." novalidate>
+        <input type="hidden" name="_subject" value="New message from the website">
+        <input type="hidden" name="form_type" value="Contact">
+        <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off">
+        <div class="row">
+          <div class="field"><label class="lb" for="c-name">Your name</label><input type="text" id="c-name" name="name" required></div>
+          <div class="field"><label class="lb" for="c-email">Your email</label><input type="email" id="c-email" name="email" required></div>
+        </div>
+        <div class="row">
+          <div class="field"><label class="lb" for="c-book">Book title or genre</label><input type="text" id="c-book" name="book"></div>
+          <div class="field"><label class="lb" for="c-service">I'm interested in</label>
+            <select id="c-service" name="service">
+              <option>Not sure yet</option>
+              <option>Book Launch Strategy</option>
+              <option>Amazon Page Optimization</option>
+              <option>Social Media and Content Strategy</option>
+              <option>ARC and Reviewer Outreach</option>
+              <option>Newsletter and Email Marketing</option>
+              <option>Media, Podcast and Blog Pitching</option>
+              <option>Author Brand and Website Content</option>
+              <option>Private Consultation</option>
+            </select>
+          </div>
+        </div>
+        <div class="field"><label class="lb" for="c-msg">Your message</label><textarea id="c-msg" name="message" required></textarea></div>
+        <button class="btn btn-gold" type="submit">Send message <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+        <p class="form-msg" role="status"></p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="f-grid">
+      <div>
+        <a href="#home" class="logo"><svg class="ic" style="width:46px;height:46px" aria-hidden="true"><use href="#logo-art"/></svg><span class="logo-text">Lanre Thawaab <em>Inkspire</em></span></a>
+        <p>Friendly, honest book marketing for authors and publishers, wherever you are.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#method">The Inkspire Method</a></li>
+          <li><a href="#resources">Free Checklist</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Connect</h4>
+        <ul>
+          <li><a href="mailto:lanrethawaabinkspire@gmail.com">lanrethawaabinkspire@gmail.com</a></li>
+          <li><a class="fb-link" href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="#contact">Send a message</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="f-bot">
+      <span>&copy; <span id="yr"></span> Lanre Thawaab Inkspire. All rights reserved.</span>
+      <button type="button" data-open="privDialog">Privacy Notice</button>
+    </div>
+  </div>
+</footer>
+
+<!-- Privacy dialog -->
+<dialog id="privDialog">
+  <button class="x" type="button" data-close aria-label="Close">&times;</button>
+  <h3>Privacy Notice</h3>
+  <p>When you send a message, join the email list or share a testimonial, I only use what you type to reply to you or to run this website.</p>
+  <p>I never sell your details or share them with other companies. Forms are delivered through Formspree, a secure form service. Your checklist progress is saved only on your own device.</p>
+  <p>If you'd like your details removed, email lanrethawaabinkspire@gmail.com and I'll take care of it.</p>
+</dialog>
+
+<!-- Testimonial dialog -->
+<dialog id="testiDialog">
+  <button class="x" type="button" data-close aria-label="Close">&times;</button>
+  <h3>Share your experience</h3>
+  <p>If we've worked together, I'd be really grateful for a few honest words.</p>
+  <form data-form data-success="Thank you so much. This means a lot to me." novalidate>
+    <input type="hidden" name="_subject" value="New testimonial">
+    <input type="hidden" name="form_type" value="Testimonial">
+    <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off">
+    <div class="field"><label class="lb" for="t-name">Your name</label><input type="text" id="t-name" name="name" required></div>
+    <div class="field"><label class="lb" for="t-email">Your email</label><input type="email" id="t-email" name="email" required></div>
+    <div class="field"><label class="lb" for="t-book">Book title</label><input type="text" id="t-book" name="book"></div>
+    <div class="field"><label class="lb" for="t-msg">Your experience</label><textarea id="t-msg" name="testimonial" required></textarea></div>
+    <label class="agree"><input type="checkbox" name="permission" value="Yes" required>You may feature my words on your website.</label>
+    <button class="btn btn-gold" type="submit">Send my words</button>
+    <p class="form-msg" role="status"></p>
+  </form>
+</dialog>
+
+<button id="toTop" type="button" aria-label="Back to top"><svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+
+<script>
+/* ============ SETTINGS ============ */
+const FACEBOOK_URL = "https://www.facebook.com/";   // paste your real Facebook page link here
+const FORMSPREE_ID = "xnpvzbll";                    // your Formspree form
+const TESTIMONIALS = [];                            // add: { quote:"...", name:"...", book:"..." }
+const MY_EMAIL     = "lanrethawaabinkspire@gmail.com";
+/* ================================== */
+
+const $  = (s, r=document) => r.querySelector(s);
+const $$ = (s, r=document) => [...r.querySelectorAll(s)];
+const root = document.documentElement;
+
+/* Splash and hero reveal */
+const splash = $('#splash');
+let splashDone = false;
+function closeSplash(){
+  if(splashDone) return;
+  splashDone = true;
+  try{ sessionStorage.setItem('lti-welcomed','1'); }catch(e){}
+  splash.classList.add('hide');
+  root.classList.add('ready');
+  setTimeout(()=>root.classList.remove('splash-on'), 850);
+}
+if(root.classList.contains('splash-on')){
+  setTimeout(closeSplash, 3200);
+  $('#enterBtn').addEventListener('click', closeSplash);
+  document.addEventListener('keydown', e=>{ if(e.key==='Escape'||e.key==='Enter') closeSplash(); });
+}else{
+  root.classList.add('ready');
+}
+
+/* Facebook links */
+$$('.fb-link').forEach(a=>a.href = FACEBOOK_URL);
+
+/* Year */
+$('#yr').textContent = new Date().getFullYear();
+
+/* Menu */
+const burger = $('#burger'), menu = $('#menu');
+burger.addEventListener('click', ()=>{
+  const open = menu.classList.toggle('open');
+  burger.setAttribute('aria-expanded', open);
+});
+$$('#menu a').forEach(a=>a.addEventListener('click', ()=>{ menu.classList.remove('open'); burger.setAttribute('aria-expanded','false'); }));
+
+/* Scroll effects */
+const header = $('header'), prog = $('#progress'), toTop = $('#toTop');
+function onScroll(){
+  const y = window.scrollY, h = document.documentElement.scrollHeight - innerHeight;
+  header.classList.toggle('scrolled', y>10);
+  prog.style.width = (h>0 ? (y/h)*100 : 0) + '%';
+  toTop.classList.toggle('show', y>700);
+}
+addEventListener('scroll', onScroll, {passive:true}); onScroll();
+toTop.addEventListener('click', ()=>scrollTo({top:0,behavior:'smooth'}));
+
+/* Reveal on scroll */
+const revealEls = $$('.reveal');
+revealEls.forEach(el=>{
+  const sibs = [...el.parentElement.children].filter(c=>c.classList.contains('reveal'));
+  el.style.transitionDelay = Math.min(sibs.indexOf(el),3) * 80 + 'ms';
+});
+if('IntersectionObserver' in window){
+  const io = new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }), {threshold:.1});
+  revealEls.forEach(el=>io.observe(el));
+}else{ revealEls.forEach(el=>el.classList.add('in')); }
+
+/* "Ask about this" fills the contact form */
+$$('[data-service]').forEach(a=>a.addEventListener('click', ()=>{
+  const sel = $('#c-service');
+  if(sel) sel.value = a.dataset.service;
+}));
+
+/* Dialogs */
+$$('[data-open]').forEach(b=>b.addEventListener('click', ()=>{ const d=document.getElementById(b.dataset.open); if(d&&d.showModal) d.showModal(); }));
+$$('dialog').forEach(d=>{
+  d.addEventListener('click', e=>{ if(e.target===d) d.close(); });
+  $$('[data-close]', d).forEach(b=>b.addEventListener('click', ()=>d.close()));
+});
+
+/* Testimonials */
+function esc(s){ return String(s).replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
+const tw = $('#testiWrap');
+if(TESTIMONIALS.length){
+  tw.innerHTML = '<div class="grid g3">' + TESTIMONIALS.map(t=>
+    '<div class="testi-card reveal in"><q>'+esc(t.quote)+'</q><b>'+esc(t.name)+'</b><span>'+esc(t.book||'')+'</span></div>').join('') + '</div>' +
+    '<p style="text-align:center;margin-top:40px"><button class="link-btn" data-open="testiDialog" type="button">Worked with me? Share your experience</button></p>';
+}else{
+  tw.innerHTML = '<div class="testi-invite reveal in"><h3>This space is waiting for your words</h3><p>If we\'ve worked together, I\'d love to hear how it went. A few honest sentences is all it takes.</p><button class="btn btn-navy" data-open="testiDialog" type="button">Share your experience</button></div>';
+}
+$$('[data-open]', tw).forEach(b=>b.addEventListener('click', ()=>$('#'+b.dataset.open).showModal()));
+
+/* Checklist */
+const items = [
+ 'My final edited manuscript is finished',
+ 'My cover is done and I\'ve checked it at thumbnail size',
+ 'My book description is written and polished',
+ 'I\'ve chosen my categories and keywords',
+ 'My author bio and photo are ready',
+ 'My Amazon author page is set up',
+ 'I\'ve claimed my Goodreads author profile',
+ 'I\'ve picked a launch date',
+ 'I\'ve invited my advance reader team',
+ 'My email list or sign up page is ready',
+ 'My launch emails are drafted',
+ 'My launch week social posts are planned',
+ 'My media and blog pitches are written',
+ 'My review request message is ready',
+ 'I have a plan for the weeks after launch'
+];
+let saved = [];
+try{ saved = JSON.parse(localStorage.getItem('lti-checklist')||'[]'); }catch(e){}
+const cl = $('#clList');
+cl.innerHTML = items.map((t,i)=>'<label><input type="checkbox" data-i="'+i+'"'+(saved.includes(i)?' checked':'')+'><span>'+t+'</span></label>').join('');
+function updateCl(){
+  const on = $$('input:checked', cl).map(x=>+x.dataset.i);
+  try{ localStorage.setItem('lti-checklist', JSON.stringify(on)); }catch(e){}
+  const pct = Math.round(on.length/items.length*100);
+  $('#clBar').style.width = pct+'%';
+  $('#clPct').textContent = pct+'%';
+  $('#clCount').textContent = on.length+' of '+items.length+' done';
+}
+cl.addEventListener('change', updateCl);
+$('#clReset').addEventListener('click', ()=>{ $$('input', cl).forEach(x=>x.checked=false); updateCl(); });
+updateCl();
+
+/* Forms: Formspree (xnpvzbll), with email fallback if the ID is ever blank */
+function setMsg(form, text, ok){
+  const m = $('.form-msg', form);
+  m.textContent = text;
+  m.className = 'form-msg ' + (ok?'ok':'err');
+}
+$$('form[data-form]').forEach(form=>{
+  form.addEventListener('submit', async e=>{
+    e.preventDefault();
+    if(!form.checkValidity()){ form.reportValidity(); return; }
+    const data = new FormData(form);
+    if(data.get('_gotcha')) return;
+    const btn = $('button[type=submit]', form);
+
+    if(!FORMSPREE_ID){
+      const lines = [];
+      data.forEach((v,k)=>{ if(!k.startsWith('_')) lines.push(k+': '+v); });
+      location.href = 'mailto:'+MY_EMAIL+'?subject='+encodeURIComponent(data.get('_subject')||'Website message')+'&body='+encodeURIComponent(lines.join('\n'));
+      setMsg(form, 'Your email app should open with your message ready to send.', true);
+      return;
+    }
+
+    const label = btn.innerHTML;
+    btn.disabled = true; btn.textContent = 'Sending...';
+    try{
+      const r = await fetch('https://formspree.io/f/'+FORMSPREE_ID, {method:'POST', body:data, headers:{'Accept':'application/json'}});
+      if(r.ok){
+        form.reset();
+        setMsg(form, form.dataset.success, true);
+      }else{
+        let detail = '';
+        try{ const j = await r.json(); if(j.errors) detail = ' ' + j.errors.map(x=>x.message).join(' '); }catch(_){}
+        setMsg(form, 'Sorry, that didn\'t go through.'+detail+' Please try again, or email me at '+MY_EMAIL+'.', false);
+      }
+    }catch(err){
+      setMsg(form, 'Sorry, the message couldn\'t be sent. Check your connection, or email me at '+MY_EMAIL+'.', false);
+    }finally{
+      btn.disabled = false; btn.innerHTML = label;
+    }
+  });
+});
+</script>
+</body>
+</html>
